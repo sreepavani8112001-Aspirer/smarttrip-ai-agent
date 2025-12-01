@@ -1,0 +1,23 @@
+{
+  "days": [
+    {
+      "date": "2026-01-10",
+      "slots": [
+        {
+          "place_id": "mock_p1",
+          "name": "Museum A",
+          "start_min": 540,
+          "duration_min": 90
+        },
+        {
+          "place_id": "mock_p2",
+          "name": "Park B",
+          "start_min": 660,
+          "duration_min": 60
+        }
+      ]
+    }
+  ],
+  "total_travel_time_min": 250,
+  "estimated_cost": 100.0
+}
